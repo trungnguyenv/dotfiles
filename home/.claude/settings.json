@@ -11,7 +11,9 @@
     }
   },
   "tui": "fullscreen",
-  "skipDangerousModePermissionPrompt": true,
+  "permissions": {
+    "defaultMode": "auto"
+  },
   "theme": "dark",
   "autoCompactEnabled": true,
   "remoteControlAtStartup": false,
