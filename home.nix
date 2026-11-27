@@ -34,6 +34,7 @@ in
     maven
     gradle
     uv        # python package/project manager
+    ffmpeg    # audio/video conversion
     # the font everything renders in
     nerd-fonts.hack
   ];
