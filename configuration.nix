@@ -29,14 +29,14 @@
   nix-homebrew = {
     enable = true;
     inherit user;
-    trust.taps = [ "docker/tap" ];
+    trust.taps = [ "docker/tap" "blackwell-systems/tap" ];
   };
   homebrew = {
     enable = true;
     onActivation.cleanup = "zap";  # remove anything not listed here
     onActivation.autoUpdate = true;
     onActivation.extraFlags = [ "--force" ];
-    taps = [ "docker/tap" ];
+    taps = [ "docker/tap" "blackwell-systems/tap" ];
     brews = [
       "herdr"
       "mole"
@@ -44,6 +44,7 @@
       "git-delta"
       "bat"
       "xcodegen"
+      "blackwell-systems/tap/agent-lsp"
     ];
     casks = [
       "wezterm"
