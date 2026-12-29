@@ -1,4 +1,13 @@
 {
+  "env": {
+    "CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD": "1"
+  },
+  "attribution": {
+    "commit": ""
+  },
+  "permissions": {
+    "defaultMode": "auto"
+  },
   "model": "opus[1m]",
   "statusLine": {
     "type": "command",
@@ -11,17 +20,9 @@
     }
   },
   "tui": "fullscreen",
-  "permissions": {
-    "defaultMode": "auto"
-  },
   "theme": "dark",
   "autoCompactEnabled": true,
   "remoteControlAtStartup": false,
   "agentPushNotifEnabled": true,
-  "attribution": {
-    "commit": ""
-  },
-  "env": {
-    "CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD": "1"
-  }
+  "skipDangerousModePermissionPrompt": true
 }
