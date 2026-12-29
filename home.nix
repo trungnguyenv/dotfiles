@@ -28,7 +28,7 @@ in
     lazygit
     pkgs-unstable.mactop  # process/resource monitor (unstable channel)
     neovim
-    nodejs_24
+    pkgs-unstable.nodejs_24  # 24.24+ (not in 26.05 yet)
     awscli2   # AWS CLI v2
     jdk17     # Java 17
     maven
