@@ -30,7 +30,7 @@ in
     neovim
     pkgs-unstable.nodejs_24  # 24.24+ (not in 26.05 yet)
     awscli2   # AWS CLI v2
-    jdk17     # Java 17
+    pkgs-unstable.jdk17  # Java 17.0.21.1+ (26.05 still ships 17.0.19 on darwin)
     maven
     gradle
     uv        # python package/project manager
